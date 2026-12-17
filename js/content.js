@@ -102,7 +102,7 @@ window.PROJECTS = [
             en:["Hybrid navigation: PPO + A* planner + safety filter","Obstacle detection with YOLOv8n","Validated in simulation on Gazebo with ROS 2","Targeting deployment on Jetson Nano (ONNX / TensorRT)"]},
     tech:["ROS 2","Gazebo","Python","Gymnasium","Stable-Baselines3","YOLOv8n","ONNX","TensorRT","Jetson Nano"] },
 
-  { id:"spineguard", cat:["embedded","iot","ai","web"], year:"2025", img:"assets/img/sg-hw.jpg",
+  { id:"spineguard", cat:["embedded","iot","ai","web"], year:"2025", img:"assets/img/cover-spineguard.jpg",
     title:"SpineGuard",
     tag:{fr:"Embarqué · Santé",en:"Embedded · Health"},
     short:{fr:"Système intelligent de surveillance de la posture pour lutter contre les douleurs de dos dues à la position assise.",en:"Smart posture monitoring system to fight back pain caused by long sitting hours."},
@@ -111,7 +111,7 @@ window.PROJECTS = [
     points:{fr:["STM32 + MPU6050 : détection précise des mouvements","ESP32 en Wi-Fi : connexion cloud en temps réel","LEDs et buzzer : correction instantanée de la posture","Backend Node.js & Express.js avec MongoDB (NoSQL)","Application Flutter : données en direct, courbes de progression, alertes intelligentes et chatbot IA","Inscription sécurisée avec vérification de l’e-mail et profil personnalisé"],
             en:["STM32 + MPU6050: precise motion detection","ESP32 Wi-Fi: real-time cloud connectivity","LEDs & buzzer: instant posture correction","Node.js & Express.js backend with MongoDB (NoSQL)","Flutter app: live data, progress charts, smart alerts and AI chatbot advice","Secure sign-up with email verification and a personalised profile"]},
     tech:["STM32","ESP32","MPU6050","C/C++","Node.js","Express.js","MongoDB","Flutter"],
-    gallery:[{type:"img",src:"assets/img/sg-hw.jpg"},{type:"img",src:"assets/img/sg1.jpg"},{type:"img",src:"assets/img/sg2.jpg"},{type:"img",src:"assets/img/sg3.jpg"},{type:"img",src:"assets/img/sg4.jpg"}] },
+    gallery:[{type:"img",src:"assets/img/sg-slide-01.jpg"},{type:"img",src:"assets/img/sg-slide-02.jpg"},{type:"img",src:"assets/img/sg-slide-03.jpg"},{type:"img",src:"assets/img/sg-slide-04.jpg"},{type:"img",src:"assets/img/sg-slide-05.jpg"},{type:"img",src:"assets/img/sg-slide-06.jpg"},{type:"img",src:"assets/img/sg-slide-07.jpg"},{type:"img",src:"assets/img/sg-slide-08.jpg"},{type:"img",src:"assets/img/sg-slide-09.jpg"},{type:"img",src:"assets/img/sg-slide-10.jpg"}] },
 
   { id:"intrusion", cat:["ai","iot","web"], year:"2024", art:"shield",
     title:{fr:"Détection d’intrus",en:"Intrusion detection"},
@@ -123,7 +123,7 @@ window.PROJECTS = [
             en:["Raspberry Pi 4 + PIR sensor + HD camera","Face-recognition model (TensorFlow, OpenCV)","Flutter app with real-time Firebase alerts"]},
     tech:["Raspberry Pi 4","Python","TensorFlow","OpenCV","Flutter","Firebase"] },
 
-  { id:"savoirx", cat:["web"], year:"2025", big:true, img:"assets/img/savoirx-dashboard.jpg",
+  { id:"savoirx", cat:["web"], year:"2025", big:true, img:"assets/img/cover-savoirx.jpg",
     title:"SavoirX",
     tag:{fr:"Web full-stack",en:"Full-stack web"},
     short:{fr:"Plateforme web de gestion et de suivi de formations, avec authentification par rôles.",en:"Web platform for managing and tracking training programs, with role-based auth."},
@@ -132,7 +132,7 @@ window.PROJECTS = [
     points:{fr:["Authentification sécurisée par rôles : Spring Security + JWT","Tableaux de bord React avec statistiques en temps réel","Gestion des formations, utilisateurs, référentiels et personnel","Interface adaptée à tous les appareils · mars – avril 2025"],
             en:["Secure role-based authentication: Spring Security + JWT","React dashboards with real-time statistics","Management of trainings, users, referentials and staff","Works across devices · March – April 2025"]},
     tech:["React.js","Spring Boot","Spring Security","JWT","REST API"],
-    gallery:[{type:"img",src:"assets/img/savoirx-dashboard.jpg"},{type:"img",src:"assets/img/savoirx-formations.jpg"},{type:"img",src:"assets/img/savoirx-login.jpg"},{type:"img",src:"assets/img/savoirx-landing.jpg"}] },
+    gallery:[{type:"img",src:"assets/img/savoirx-landing.jpg"},{type:"img",src:"assets/img/savoirx-login.jpg"},{type:"img",src:"assets/img/savoirx-dashboard.jpg"},{type:"img",src:"assets/img/savoirx-formations.jpg"}] },
 
   { id:"risc16", cat:["embedded"], year:"2026", big:true, art:"chip",
     title:"RISC-16",
